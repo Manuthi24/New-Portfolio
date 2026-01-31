@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Manuthi</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Manuthi Magedaragama</span>
+                </h1>
+                <h2 class="hero-subtitle">Data Science Student & Aspiring Analyst</h2>
+                <p class="hero-description">
+                    I transform data into actionable insights through analytics, visualization, and machine learning. Available for internships and freelance projects.
+                </p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToContact()">Hire Me</button>
+                    <button class="btn btn-secondary">Download CV</button>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://github.com/Manuthi24" class="social-link">GitHub</a>
+                    <a href="https://www.linkedin.com/in/manuthi-magedaragama/" class="social-link">LinkedIn</a>
+                    <a href="https://web.facebook.com/manuthi.mewanya.magedaragama" class="social-link">Facebook</a>
+                    <a href="https://www.kaggle.com/manuthimagedaragama" class="social-link">Kaggle</a>
+                    <a href="mailto:manuthimagedaragama@gmail.com" class="social-link">Email</a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <img src="profile.png" alt="Your Photo" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Elements -->
+        <div class="floating-icons">
+            <div class="floating-icon">💻</div>
+            <div class="floating-icon">🚀</div>
+            <div class="floating-icon">⚡</div>
+            <div class="floating-icon">🎨</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="bg-decoration bg-decoration-1"></div>
+        <div class="bg-decoration bg-decoration-2"></div>
+        
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">
+                Passionate about transforming data into actionable insights
+            </p>
+
+            <div class="about-main">
+                <div class="about-intro">
+                    <div class="intro-card">
+                        <div class="intro-header">
+                            <div class="profile-badge">
+                                <span class="badge-icon">👨‍💻</span>
+                                <div class="badge-text">
+                                    <h3>Manuthi Magedaragama</h3>
+                                    <p>Data Science Student & Aspiring Analyst</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="intro-content">
+                           <div class="section">
+                                <p>I'm a motivated Data Science undergraduate at Sri Lanka Institute of Information Technology (SLIIT), specializing in Data Science. With a strong foundation in analytics, statistical modeling, and machine learning, I transform raw data into actionable insights that drive business decisions.</p>
+                           </div>
+                           <br>
+
+                           <div class="section">
+                                <p>My expertise spans across data analytics, AI/ML engineering, and full-stack development. I'm proficient in Python, R, SQL, and modern data tools like Power BI, Tableau, and Jupyter Notebook.</p>
+                           </div>
+
+                           <div class="section">
+                                <p>Currently seeking internship opportunities and freelance projects where I can apply my analytical thinking and technical expertise to solve real-world data challenges.</p>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="info-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎓</span>
+                            <h3>Education</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="edu-item">
+                                <div class="edu-degree">Bachelor's in Computer Science</div>
+                                <div class="edu-spec">Software Engineering</div>
+                                <div class="edu-institution">
+                                    <span class="edu-icon">🏛️</span>
+                                    <span>University Name</span>
+                                </div>
+                                <div class="edu-year">2020 - 2024</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-header">
+                            <span class="card-icon">💼</span>
+                            <h3>Experience</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="edu-item">
+                                <div class="edu-degree">Full Stack Developer</div>
+                                <div class="edu-spec">Tech Company</div>
+                                <div class="edu-institution">
+                                    <span class="edu-icon">🏢</span>
+                                    <span>Company Name</span>
+                                </div>
+                                <div class="edu-year">2023 - Present</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-header">
+                            <span class="card-icon">🚀</span>
+                            <h3>What I Do</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="specialties-list">
+                                <div class="specialty-item">
+                                    <span class="specialty-icon">💻</span>
+                                    <div class="specialty-content">
+                                        <strong>Web Development</strong>
+                                        <span>React, Node.js, Python</span>
+                                    </div>
+                                </div>
+                                <div class="specialty-item">
+                                    <span class="specialty-icon">🎨</span>
+                                    <div class="specialty-content">
+                                        <strong>UI/UX Design</strong>
+                                        <span>Figma, Adobe XD</span>
+                                    </div>
+                                </div>
+                                <div class="specialty-item">
+                                    <span class="specialty-icon">📱</span>
+                                    <div class="specialty-content">
+                                        <strong>Mobile Apps</strong>
+                                        <span>React Native, Flutter</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">📚</div>
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                            <span class="stat-detail">Web & Mobile</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⚡</div>
+                            <h3>30+</h3>
+                            <p>Technologies</p>
+                            <span class="stat-detail">Programming Languages & Tools</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🎯</div>
+                            <h3>100%</h3>
+                            <p>Client Satisfaction</p>
+                            <span class="stat-detail">Quality & Commitment</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🚀</div>
+                            <h3>2020</h3>
+                            <p>Started Journey</p>
+                            <span class="stat-detail">Continuous Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+                Showcasing my best work and creative solutions
+            </p>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-media">
+                        <img src="project1.jpg" alt="Project 1" onerror="this.style.display='none'">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">Live Demo</a>
+                                <a href="#" class="project-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">A full-featured e-commerce solution with payment integration and admin dashboard.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-media">
+                        <img src="project2.jpg" alt="Project 2" onerror="this.style.display='none'">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">Live Demo</a>
+                                <a href="#" class="project-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Task Management App</h3>
+                        <p class="project-description">A collaborative task management application with real-time updates.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-media">
+                        <img src="project3.jpg" alt="Project 3" onerror="this.style.display='none'">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">Live Demo</a>
+                                <a href="#" class="project-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Weather Dashboard</h3>
+                        <p class="project-description">A beautiful weather dashboard with location-based forecasts.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">API</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="bg-decoration bg-decoration-1"></div>
+        <div class="bg-decoration bg-decoration-2"></div>
+        
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <p class="section-subtitle">
+                Technologies and tools I work with to build exceptional solutions
+            </p>
+
+            <div class="skills-categories">
+                <div class="skill-category-box">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript">
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python">
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java">
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" alt="C++">
+                            <span>C++</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category-box">
+                    <h3 class="category-title">Frameworks & Libraries</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/react-native.png" alt="React">
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/nodejs.png" alt="Node.js">
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/vue-js.png" alt="Vue.js">
+                            <span>Vue.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/django.png" alt="Django">
+                            <span>Django</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category-box">
+                    <h3 class="category-title">Tools & Technologies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/git.png" alt="Git">
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/docker.png" alt="Docker">
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/mysql-logo.png" alt="MySQL">
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://img.icons8.com/color/48/000000/mongodb.png" alt="MongoDB">
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Services I Offer</h2>
+            <p class="section-subtitle">
+                Professional solutions for your business needs
+            </p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Custom web applications built with modern technologies and best practices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Mobile Development</h3>
+                    <p>Native and cross-platform mobile apps for iOS and Android devices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful and intuitive user interfaces designed for optimal user experience.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Consulting</h3>
+                    <p>Technical consulting and code review to improve your development processes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="bg-decoration bg-decoration-1"></div>
+        
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">
+                        Let's discuss your project or collaboration opportunity
+                    </p>
+
+                    <div class="info-items">
+                        <div class="info-item">
+                            <span class="info-icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:your.email@example.com" class="info-link">your.email@example.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📱</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Your City, Country</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-contact">
+                        <h4>Follow Me</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">
+                                <img src="https://img.icons8.com/color/24/000000/github.png" alt="GitHub">
+                            </a>
+                            <a href="#" class="social-icon">
+                                <img src="https://img.icons8.com/color/24/000000/linkedin.png" alt="LinkedIn">
+                            </a>
+                            <a href="#" class="social-icon">
+                                <img src="https://img.icons8.com/color/24/000000/twitter.png" alt="Twitter">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Your Name. All rights reserved.</p>
+            <p>Built with ❤️ using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
